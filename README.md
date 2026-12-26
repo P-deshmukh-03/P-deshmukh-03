@@ -57,39 +57,6 @@ I enjoy building practical applications that solve real-world problems and conti
 
 ---
 🚀 Featured Projects
-### 🎓 Student Management System
-
-A desktop-based student management application designed to simplify and centralize student, course, examination, and academic result management using Java and MySQL.
-
-#### ✨ Key Features
-
-- 🔐 User authentication with secure password hashing
-- 👨‍🎓 Student registration and student information management
-- 📚 Course creation and course management
-- 📝 Examination management
-- 📊 Student marks and result management
-- 📄 PDF report generation and export
-- 📑 CSV data export
-- 🏗️ Layered application architecture
-- 🗄️ MySQL database integration
-- 🔗 JDBC-based database connectivity
-
-#### 🛠️ Tech Stack
-
-`Java 21` `Java Swing` `MySQL` `JDBC` `Maven` `BCrypt` `PDFBox`
-
-#### 💡 Project Highlights
-
-- Full desktop application development
-- Object-oriented Java programming
-- GUI development using Java Swing
-- Relational database integration with MySQL
-- Authentication and password security
-- PDF and CSV export functionality
-- Structured layered application architecture
-
-🔗 **[View Repository](https://github.com/P-deshmukh-03/student-management-system)**
-
 ### 💼 Smart Placement & Job Portal
 
 A full-stack web-based placement and job management platform designed to connect students, recruiters, and administrators through a centralized system.
@@ -123,6 +90,38 @@ A full-stack web-based placement and job management platform designed to connect
 
 🔗 **[View Project Repository](https://github.com/P-deshmukh-03/smart-placement-job-portal)**
 
+### 🛡️ DevProbe — Secure API Testing & Documentation Platform
+
+A full-stack API testing, contract verification, and documentation platform designed to help developers build, test, secure, and document HTTP APIs in a dark-themed workspace using Node.js, Express.js, Vanilla JavaScript, and MySQL.
+
+#### ✨ Key Features
+
+- 🌐 Tabbed HTTP request builder supporting all standard methods (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`, `HEAD`, `OPTIONS`)
+- 🔍 Live response inspector with pretty-printed JSON syntax highlighting, latency tracking, and XSS-safe rendering
+- 🛡️ Proactive SSRF defense blocking private, loopback, link-local, and cloud metadata IPs with socket-level DNS pinning
+- 🔐 Environment manager with `{{variable}}` templating and AES-256-GCM encrypted secrets with UI masking (`••••••••`)
+- 🧪 Declarative automated contract testing across 5 assertion categories (`status_code`, `response_time`, `header`, `body_text`, `json_path`)
+- 📁 Hierarchical collections and saved requests backed by MySQL with credential scrubbing
+- 📊 Execution history audit trail with 64 KB response caps and side-by-side LCS response diff comparison
+- 📄 One-click API documentation generator exporting GitHub-Flavored Markdown and sandboxed standalone HTML5
+- 📦 Standardized `devprobe/v1` JSON collection import and export with atomic MySQL transactions
+- ✅ Comprehensive automated test suite with **1,746 passing tests** across 13 suites
+
+#### 🛠️ Tech Stack
+
+`Node.js 18+` `Express.js 5.x` `Vanilla JavaScript (ES6+)` `HTML5` `CSS3` `MySQL / MariaDB` `mysql2` `AES-256-GCM`
+
+#### 💡 Project Highlights
+
+- Full-stack API testing & documentation platform
+- Enterprise-grade SSRF protection and DNS rebinding mitigation
+- AES-256-GCM encryption at rest for sensitive environment secrets
+- Zero-script sandboxed API documentation preview (`sandbox=""`)
+- Automated contract verification with 1,746 passing tests
+- Atomic transactional collection import/export (`devprobe/v1`)
+- Modular three-tier architecture with centralized error handling
+
+🔗 **[View Repository](https://github.com/P-deshmukh-03/DevProbe)**
 
 ## 📚 Currently Learning
 
