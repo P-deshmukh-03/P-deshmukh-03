@@ -92,21 +92,21 @@ A full-stack web-based placement and job management platform designed to connect
 
 ### 🌱 SkillPath — Skill Development & Learning Progress Tracker
 
-A full-stack learning management and progress-tracking platform designed to help learners organize learning goals, manage milestones and tasks, track study sessions, monitor learning streaks, and analyze their progress through an intuitive Botanical Mist glassmorphism workspace using Node.js, Express.js, Vanilla JavaScript, and MySQL.
+A full-stack learning and progress-tracking platform that helps users organize learning goals, manage study activities, track progress, and analyze skill development using Node.js, Express.js, Vanilla JavaScript, and MySQL.
 
 #### ✨ Key Features
 
-- 🎯 **Goal Management:** Create, update, delete, search, and track personal learning goals with status management.
-- 🗺️ **Learning Roadmaps:** Structured learning paths with reusable goal templates for organizing skill development.
-- 📋 **Milestone & Task Management:** Break learning goals into milestones and tasks with priorities, deadlines, and completion tracking.
-- ⏱️ **Study Session Tracker:** Live study timer with pause, resume, manual session logging, and study history.
-- 📊 **Advanced Analytics:** Interactive Chart.js dashboards for study trends, goal distribution, task completion, and weekly comparisons.
-- 🔥 **Learning Streaks:** Current and longest streak tracking with a monthly activity calendar.
-- 📚 **Resource Management:** Save, organize, search, filter, and manage learning resources linked to personal goals.
-- 📄 **Reports & CSV Export:** Generate date-based learning reports and export study sessions, goals, tasks, resources, and complete reports.
-- 🔔 **Notification System:** In-app notifications for upcoming deadlines, overdue tasks, and completed goals and tasks, with duplicate prevention.
-- 🔐 **Secure Authentication:** bcrypt password hashing, MySQL-backed sessions, session regeneration, and user-specific data access.
-- ✅ **Comprehensive Testing:** 40/40 API and security regression assertions passed across the implemented features.
+- 🎯 Personal learning goal management
+- 🗺️ Structured learning roadmaps and reusable goal templates
+- 📋 Milestone and task management with priorities and deadlines
+- ⏱️ Live study timer and session tracking
+- 📊 Interactive dashboard and advanced learning analytics
+- 🔥 Current and longest learning streak tracking with activity calendar
+- 📚 Learning resource management
+- 📄 Learning reports and CSV data exports
+- 🔔 Automated deadline and task completion notifications
+- 🔐 Secure authentication and MySQL-backed session management
+- ✅ 40/40 passing API and security regression assertions
 
 #### 🛠️ Tech Stack
 
@@ -114,14 +114,14 @@ A full-stack learning management and progress-tracking platform designed to help
 
 #### 💡 Project Highlights
 
-- Full-stack learning and productivity management platform.
-- Secure authentication with MySQL-backed session management.
-- Modular architecture using Express controllers, routes, and middleware.
-- Dynamic progress calculation for goals, milestones, and tasks.
-- Interactive analytics, learning streaks, and activity visualization.
-- Transaction-based goal template application.
-- Secure CSV exports with formula-injection protection.
-- Responsive Botanical Mist glassmorphism user interface.
+- Full-stack learning and productivity management platform
+- Secure user authentication and session handling
+- Modular three-tier backend architecture
+- Dynamic learning progress calculation
+- Interactive charts and learning activity visualization
+- Transaction-based goal template application
+- Secure CSV exports with formula-injection protection
+- Responsive Botanical Mist glassmorphism interface
 
 🔗 **[View Repository](https://github.com/P-deshmukh-03/SkillPath)**
 
