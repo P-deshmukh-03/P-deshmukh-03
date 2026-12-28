@@ -127,33 +127,27 @@ A full-stack learning and progress-tracking platform that helps users organize l
 
 ## 📚 Currently Learning
 
-```text
-Java
-Spring Boot
-Spring Security
-REST APIs
-SQL & PostgreSQL
-Python
-AI / GenAI
-Git & GitHub
-Docker
-Software Architecture
-```
+- Java Backend Development
+- Node.js & Express.js
+- REST API Development
+- MySQL & Database Management
+- Advanced JavaScript
+- Spring Boot & Spring Security
+- Data Structures & Algorithms
+- Software Architecture
+- Git & GitHub
+- Cloud Computing
 
 ---
 
 ## 💡 What I Like Building
 
-```text
-✔ Real-world software applications
-✔ Backend APIs
-✔ Database-driven systems
-✔ Automation tools
-✔ AI-powered applications
-✔ Practical academic & industry-oriented projects
-```
-
----
+  - Real-world full-stack applications  
+  - Backend systems and REST APIs  
+  - Database-driven applications  
+  - Secure and scalable software solutions  
+  - Developer tools and automation systems  
+  - Practical projects solving real-world problems
 
 ### 📊 GitHub Stats
 <div align="center">
